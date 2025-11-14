@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="./public/css/main.css">
+  <link rel="stylesheet" href="./node_modules/swiper/swiper-bundle.min.css">
+</head>
+<body>
+  
+<input type="radio"  name="show" id="show">
+<input type="radio"  name="show" id="close">
+<label for="show">
+<svg xmlns="http://www.w3.org/2000/svg"  viewBox="0 0 50 50" width="30px" height="30px"><path d="M 3 9 A 1.0001 1.0001 0 1 0 3 11 L 47 11 A 1.0001 1.0001 0 1 0 47 9 L 3 9 z M 3 24 A 1.0001 1.0001 0 1 0 3 26 L 47 26 A 1.0001 1.0001 0 1 0 47 24 L 3 24 z M 3 39 A 1.0001 1.0001 0 1 0 3 41 L 47 41 A 1.0001 1.0001 0 1 0 47 39 L 3 39 z"/></svg></label>
+<label for="show"></label>
+
+<div class="parent">
+  <label for="close">&times;</label>
+</div>
+<!-- start swiper -->
+<div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+      <div class="swiper-slide"><img src="./public/image/Koenigsegg-Jesko-Absolut-scaled.png" alt=""></div>
+      <div class="swiper-slide"><img src="./public/image/Koenigsegg-Jesko-Absolut-scaled.png" alt=""></div>
+      <div class="swiper-slide"><img src="./public/image/Koenigsegg-Jesko-Absolut-scaled.png" alt=""></div>
+      <div class="swiper-slide"><img src="./public/image/Koenigsegg-Jesko-Absolut-scaled.png" alt=""></div>
+   
+    </div>
+    <div class="swiper-button-next"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-pagination"></div>
+  </div>
+
+
+  <script src="./node_modules/swiper/swiper-bundle.min.js"></script>
+
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      spaceBetween: 30,
+      centeredSlides: true,
+      autoplay: {
+        delay: 2500,
+        disableOnInteraction: false,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+</body>
+</html>
